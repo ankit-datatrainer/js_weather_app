@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Today</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+
+<body>
+    <div class="main-div">
+        <div class="image_card">
+            <h1>Weather Today </h1>
+            <img class="weather_image" src="https://cdn-icons-png.flaticon.com/512/7133/7133364.png" alt="">
+        </div>
+
+        <div class="weather-card">
+            <div class="search-box">
+                <input type="text" id="city-input" placeholder="Enter city name...">
+                <button id="search-box"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <div id="display-box" style="display: none;">
+                <div id="city-name">
+                <p>Mumbai</p>
+            </div>
+            <div id="images">
+                <img class="weather-pic" src="assets/rainy.png" alt="">
+            </div>
+            <div class="weather-details">
+                <p id="weather-info"> 38.26</p>
+                <p id="weather-info-2">sunny weather</p>
+                <p id="wind-speed">3.34 m/s</p>
+            </div>
+            <div class="error-msg" style="display: none;">
+                <p>Invalid city name or network error. Please try again.</p>
+            </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

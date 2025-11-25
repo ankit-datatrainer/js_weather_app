@@ -1,0 +1,101 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #000000;
+    padding-top: 100px;
+}
+
+.main-div {
+    background-image: linear-gradient(to right top, #7b9ccd, #6389d7, #5874dc, #5e5adc, #7136d4);
+    border-radius: 10px;
+    align-self: center;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#city-name {
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.image_card {
+    display: flex;
+
+}
+
+.image_card h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+
+.weather_image {
+    width: 50px;
+
+}
+
+.weather-card {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.weather-card input {
+    border-radius: 20px;
+    padding: 10px;
+    height: 25px;
+    width: 250px;
+}
+
+.weather-card button {
+    font-size: 20px;
+    color: rgb(23, 23, 38);
+    background: #0ea3da;
+    border-radius: 100%;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+}
+
+#images {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.weather-pic {
+    width: 70px;
+
+}
+
+.weather-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#weather-info {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#weather-info-2 {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#wind-speed {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
